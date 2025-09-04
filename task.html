@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./task.css">
+</head>
+<body>
+    <div class="container">
+    <!-- Signup form -->
+    <form id="signupForm">
+        <div class="form_wrapper">
+            <h2>Sign Up</h2>
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" name="firstName" required>
+              <div class="error-message" id="firstNameError"></div>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" name="lastName" required>
+              <div class="error-message" id="lastNameError"></div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+              <div class="error-message" id="emailError"></div>
+            </div>
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input type="password" id="password" name="password" required>
+              <div class="error-message" id="passwordError"></div>
+            </div>
+            <div class="form-group">
+              <label for="confirmPassword">Confirm Password</label>
+              <input type="password" id="confirmPassword" name="confirmPassword" required>
+              <div class="error-message" id="confirmPasswordError"></div>
+            </div>
+            <button type="submit">Submit</button>
+            <div class="alert"></div>
+            <div class="toggle">
+              <p>Already have an account? <a id="showLogin">Login</a></p>
+            </div>
+
+        </div>
+    </form>
+    <!-- Login form -->
+    <form id="loginForm" style="display:none;">
+        <div class="form_wrapper">
+            <h2>Login</h2>
+            <div class="form-group">
+              <label for="loginEmail">Email</label>
+              <input type="email" id="loginEmail" name="loginEmail" required>
+              <div class="error-message" id="loginEmailError"></div>
+            </div>
+            <div class="form-group">
+              <label for="loginPassword">Password</label>
+              <input type="password" id="loginPassword" name="loginPassword" required>
+              <div class="error-message" id="loginPasswordError"></div>
+            </div>
+            <button type="submit">Submit</button>
+            <div class="alert"></div>
+            <div class="toggle">
+              <p>Do you have not an account? <a id="showSignup">Sign Up</a></p>
+            </div>
+        </div>
+    </form>
+  </div>
+    <script src="./task.js"></script>
+</body>
+</html>
